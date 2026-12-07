@@ -2,6 +2,8 @@
 
 这是一个 GitHub Pages 静态页面，内容整理自 `bj.docx`。
 
+Markdown 转换稿见 `bj.md`。
+
 页面包含三个步骤：
 
 1. 注册并登录

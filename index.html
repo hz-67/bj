@@ -200,6 +200,12 @@
         text-decoration: none;
       }
 
+      .downloads {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+      }
+
       .download:hover,
       .download:focus-visible {
         color: #093b2d;
@@ -276,7 +282,10 @@
 
         <footer class="footer">
           <span>内容整理自笔记文件 bj.docx</span>
-          <a class="download" href="bj.docx" download>下载原始文档</a>
+          <span class="downloads">
+            <a class="download" href="bj.md">查看 Markdown</a>
+            <a class="download" href="bj.docx" download>下载 Word 原文</a>
+          </span>
         </footer>
       </main>
     </div>
