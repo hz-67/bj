@@ -1,19 +1,13 @@
-# 注册与 API Key 配置笔记
+# 人工智能的应用：API 申请与安全实践笔记
 
-这是一个 GitHub Pages 静态页面，内容整理自 `bj.docx`。
+这是《人工智能应用》课程的学习笔记与复习提纲，内容包括：
 
-Markdown 转换稿见 `bj.md`。
+1. 人工智能的典型应用场景
+2. API 申请流程
+3. API Key 管理与安全底线
 
-页面包含三个步骤：
+Markdown 原文件为 `bjj.md`。
 
-1. 注册并登录
-2. 创建 API Key
-3. 复制并保存（最关键）
+## 在线访问
 
-## 本地预览
-
-直接打开 `index.html`，或在本目录运行静态文件服务器。
-
-## 发布
-
-GitHub Pages 使用 `main` 分支根目录作为发布来源。
+GitHub Pages 首页由 `index.html` 提供，`bjj.md` 可直接访问。
